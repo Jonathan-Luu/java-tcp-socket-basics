@@ -1,4 +1,4 @@
-# TCPSocketDemo  
+# java-tcp-socket-basics  
 Emulates TCP server to client socket communication  
 CSC 138 Project 0  
   
